@@ -1,0 +1,8 @@
+openai
+anthropic
+python-dotenv
+fastapi
+uvicorn
+tiktoken
+
+tenacity
